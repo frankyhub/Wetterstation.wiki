@@ -14,7 +14,7 @@ Alternativ stehen auch weitere Wetterdienste zur Verfügung, z.B. weatherstack.c
 
 Unter URL https://home.openweathermap.org/users/sign_up einen Account eröffnen.
 
-![Bild](main/png/10wetter.png)
+![Bild](https://github.com/frankyhub/Wetterstation/blob/main/png/10wetter.png)
 
 
 Einen API-Schlüssel erzeugen und kopieren.
