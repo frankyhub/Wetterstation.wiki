@@ -19,7 +19,7 @@ Unter URL https://home.openweathermap.org/users/sign_up einen Account eröffnen.
 
 Einen API-Schlüssel erzeugen und kopieren.
 
-![Bild](/png/11wetter.png)
+![Bild](png/11wetter.png)
 
 Die Temperatrurdaten werden ab dem absoluten Nullpunkt von -273,15 °C angezeigt.
 
