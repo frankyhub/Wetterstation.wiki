@@ -19,7 +19,7 @@ Unter URL https://home.openweathermap.org/users/sign_up einen Account eröffnen.
 
 Einen API-Schlüssel erzeugen und kopieren.
 
-![Bild](png/11wetter.png)
+![Bild](https://github.com/frankyhub/Wetterstation/blob/main/png/11wetter.png)
 
 Die Temperatrurdaten werden ab dem absoluten Nullpunkt von -273,15 °C angezeigt.
 
@@ -28,17 +28,17 @@ Die Zeiten (sunrise und sunset) werden im unixtimestamp angezeigt. Umrechenen mi
 
 Die Wetterdaten im Klartext abrufen: https://openweathermap.org/find?q=Tegernsee
 
-![Bild](/pic/12wetter.png)
+![Bild](https://github.com/frankyhub/Wetterstation/blob/main/png/12wetter.png)
 
 Die Wetterdaten auf der Weather-Map anzeigen:
 
-![Bild](/pic/13wetter.png)
+![Bild](https://github.com/frankyhub/Wetterstation/blob/main/png/13wetter.png)
 
 https://openweathermap.org/weathermap?basemap=map&cities=true&layer=temperature&lat=47.7097&lon=11.7527&zoom=12
 
 Die Windrichtung bestimmen:
 
-![Bild](/pic/14wetter.png)
+![Bild](https://github.com/frankyhub/Wetterstation/blob/main/png/14wetter.png)
 
 C++ Wetterdaten im Seriellen Monitor anzeigen.
 
